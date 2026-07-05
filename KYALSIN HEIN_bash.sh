@@ -1,13 +1,18 @@
 #!/bin/bash
 
-echo "Number of div tags:"
-grep -o "<div" cv.html | wc -l
+echo "===== NEW COMMENT COUNTER REPORT =====" > KYALSIN HEIN_bash_report.txt
 
-echo "Number of image tags:"
-grep -o "<img" cv.html | wc -l
+count_html=$(grep -ro "// new:" *.html 2>/dev/null | wc -l)
+count_css=$(grep -ro "/\* new:" *.css 2>/dev/null | wc -l)
+count_js=$(grep -ro "// new:" *.js 2>/dev/null | wc -l)
 
-echo "Number of links:"
-grep -o "<a" cv.html | wc -l
+echo "HTML new comments: $count_html" | tee -a KYALSIN HEIN_bash_report.txt
+echo "CSS new comments: $count_css" | tee -a KYALSIN HEIN_bash_report.txt
+echo "JS new comments: $count_js" | tee -a KYALSIN HEIN_bash_report.txt
 
-echo "Number of heading tags:"
-grep -Eo "<h[1-6]" cv.html | wc -l
+total=$((count_html + count_css + count_js))
+
+echo "----------------------------------" | tee -a KYALSIN HEIN_bash_report.txt
+echo "TOTAL NEW COMMENTS: $total" | tee -a KYALSIN HEIN_bash_report.txt
+
+echo "Report saved to KYALSIN HEIN_bash_report.txt"

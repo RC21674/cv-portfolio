@@ -1,0 +1,33 @@
+{
+  "name": "KYALSIN HEIN",
+  "title": "Computer Science Student",
+  "about": " Welcome to my portfolio website. I created this website to show my skills. I love web development.",
+
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+
+  "education": [
+    {
+      "school": "Lancaster University Leipzig",
+      "degree": "Foundation in Computer Science",
+      "year": "2026 - 2027"
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "Assessment B",
+      "description": "A simple web portfolio built using HTML, CSS, and JavaScript to display personal information dynamically."
+    }
+  ],
+
+  "contact": {
+    "email": "kyalsinhein.mm12@gmail.com",
+    "phone": "+45779583978",
+    "location": "Leipzig, Germany",
+    "github": "https://github.com/RC21674"
+  }
+}
