@@ -48,3 +48,6 @@ The website includes interactive features such as typing animation and scroll-tr
 - Typing animation
 - Scroll-triggered animations
 - Interactive buttons
+
+## CHANGE
+(Updated before submission").
